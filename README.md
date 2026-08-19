@@ -35,7 +35,6 @@ Passionate about building secure, scalable, and user-friendly web applications u
 A full-stack expense tracking application built with the MERN Stack.
 
 **Key Features**
-- 🔐 Secure JWT Authentication
 - 💸 Income & Expense Management
 - 🤖 AI-powered Expense Insights
 - 📱 Responsive User Interface
