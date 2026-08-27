@@ -42,7 +42,7 @@ A full-stack expense tracking application built with the MERN Stack.
 
 **Tech Stack**
 
-React.js • Node.js • Express.js • MongoDB
+React.js 
 
 🔗 GitHub: https://github.com/vjnithish17/ai-expense-tracker
 
@@ -60,7 +60,7 @@ A responsive web application developed to simplify dairy farm operations and dat
 
 **Tech Stack**
 
-React.js • Node.js • Express.js • MongoDB
+javascript (E6+)
 
 🔗 GitHub: https://github.com/vjnithish17/Dairy-Farm
 
