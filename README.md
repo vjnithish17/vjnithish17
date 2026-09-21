@@ -23,7 +23,7 @@ Passionate about building secure, scalable, and user-friendly web applications u
 ## 🚀 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react,nodejs,express,mongodb,git,github,postman,vscode,npm" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react,nodejs,express,mongodb,git,github,postman,vscode" />
 </p>
 
 ---
