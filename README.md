@@ -87,7 +87,7 @@ javascript (E6+)
 
 ## 📫 Connect With Me
 
-- 💼 **LinkedIn:** https://www.linkedin.com/in/nithish-e-27b2822a5
+- 💼 **LinkedIn:** https://www.linkedin.com/in/nithyasundharam-e/
 - 🌐 **Portfolio:** https://nithish-plum.vercel.app
 - 📧 **Email:** vjnithish17@gmail.com
 
