@@ -1,213 +1,223 @@
 
-<!-- =====================================================
-     NITHISH E | PREMIUM GITHUB PROFILE
-     Minimal Corporate | Blue & White | Executive Edition
-===================================================== -->
+<!-- ======================================================
+     NITHISH E | COLORFUL ANIMATED GITHUB PROFILE
+====================================================== -->
 
-<!-- TOP BANNER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0756B8,50:1689DB,100:50C8E8&height=200&section=header&text=NITHISH%20E&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=60&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,35:2575FC,70:00C9FF,100:92FE9D&height=230&section=header&text=NITHISH%20E&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20MERN%20STACK&descSize=17&descAlignY=60&animation=twinkling"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=3000&pause=1000&color=0875CE&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+MongoDB;Turning+Ideas+Into+Digital+Solutions;Always+Learning.+Always+Building." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2500&pause=700&color=7B2FF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Developer;React.js+%7C+Node.js+%7C+MongoDB;Building+Digital+Experiences;Code.+Create.+Innovate."/>
 
 <br/>
 
 <a href="https://nithish-plum.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-0866C6?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/🌐_PORTFOLIO-7B2FF7?style=for-the-badge"/>
 </a>
-<a href="https://www.linkedin.com/in/nithish-e-27b2822a5/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/nithish-e-27b2822a2/">
+<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://github.com/vjnithish17">
-<img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=vjnithish17&label=PROFILE%20VISITORS&color=0875CE&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=vjnithish17&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge"/>
 
 </div>
 
----
+<!-- ABOUT SECTION -->
+<img width="100%" height="5" src="https://capsule-render.vercel.app/api?type=rect&color=0:7B2FF7,100:00C9FF&height=5"/>
 
-<!-- ABOUT -->
-## 👋 About Me
+## 👨‍💻 ABOUT ME
 
-Full Stack Developer passionate about building responsive,
-scalable and user-focused web applications.
+<div align="center">
 
-- ⚛️ Frontend Development with React.js
-- ⚙️ Backend Development with Node.js & Express
-- 🗄️ MongoDB & REST API Integration
-- 🔐 JWT Authentication & Role-Based Access
+### Hello! I'm Nithish 👋
+
+**Full Stack Developer | MERN Stack Enthusiast**
+
+Creating modern, responsive and scalable web applications
+with clean code and creative user experiences.
+
+</div>
+
+- ⚡ React.js & JavaScript Development
+- 🚀 Node.js & Express.js
+- 🗄️ MongoDB & REST APIs
+- 🔐 JWT Authentication & RBAC
 - 🎨 Modern UI/UX & Responsive Design
-
----
+- 💡 Passionate about building real-world applications
 
 <!-- SKILLS -->
-## ⚡ Technology Stack
+<img width="100%" height="5" src="https://capsule-render.vercel.app/api?type=rect&color=0:00C9FF,100:92FE9D&height=5"/>
+
+## ⚡ TECHNICAL SKILLS
 
 <div align="center">
 
-**FRONTEND**
+### 🎨 Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,bootstrap" height="48"/>
-
-<br/><br/>
-
-**BACKEND & DATABASE**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" height="48"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,bootstrap&theme=light"/>
 
 <br/><br/>
 
-**TOOLS & PLATFORMS**
+### ⚙️ Backend & Database
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" height="48"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=light"/>
+
+<br/><br/>
+
+### 🛠️ Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=light"/>
 
 </div>
-
----
 
 <!-- PROJECTS -->
-## 🚀 Selected Projects
+<img width="100%" height="5" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF512F,100:DD2476&height=5"/>
+
+## 🚀 FEATURED PROJECTS
 
 <div align="center">
 
-### 01 / SMART SERVICE BOOKING SYSTEM
+### 🟣 01. SMART SERVICE BOOKING SYSTEM
 
-<img src="https://img.shields.io/badge/MERN-Stack-0875CE?style=flat-square"/>
-<img src="https://img.shields.io/badge/JWT-Authentication-333333?style=flat-square"/>
-<img src="https://img.shields.io/badge/RBAC-Access%20Control-1689DB?style=flat-square"/>
+<img src="https://img.shields.io/badge/MERN-Stack-7B2FF7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/JWT-Authentication-2575FC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RBAC-Security-00A896?style=for-the-badge"/>
 
-**A complete service management platform.**
+**Full Stack Service Management Platform**
 
-Customer booking • Technician assignment • Admin dashboard
-• Role-based authentication • Service tracking
+A multi-role booking platform connecting customers,
+technicians and administrators.
+
+- Booking & Technician Management
+- Admin Dashboard
+- JWT Authentication & Role-Based Access
+- Service Tracking & REST APIs
 
 <a href="https://ssb-projects.vercel.app/">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0875CE?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/🚀_LIVE_PROJECT-7B2FF7?style=for-the-badge"/>
 </a>
 
 <br/><br/>
 
 ---
 
-### 02 / HERITAGE RICE
+### 🔵 02. HERITAGE RICE
 
-<img src="https://img.shields.io/badge/WEB-Development-0875CE?style=flat-square"/>
-<img src="https://img.shields.io/badge/RESPONSIVE-UI-1689DB?style=flat-square"/>
+<img src="https://img.shields.io/badge/WEB-DEVELOPMENT-2575FC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RESPONSIVE-UI-00C9FF?style=for-the-badge"/>
 
-**Modern digital product presentation.**
+**Modern E-Commerce Web Experience**
 
-Product-focused design • Responsive layouts
-• Structured content • User-friendly experience
+A product-focused digital experience with responsive
+layouts and modern visual presentation.
 
 <a href="https://heritage-rice.vercel.app/">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0875CE?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/🚀_LIVE_PROJECT-2575FC?style=for-the-badge"/>
 </a>
 
 <br/><br/>
 
 ---
 
-### 03 / PERSONAL DEVELOPER PORTFOLIO
+### 🟢 03. PERSONAL DEVELOPER PORTFOLIO
 
-<img src="https://img.shields.io/badge/REACT.js-Frontend-0875CE?style=flat-square"/>
-<img src="https://img.shields.io/badge/VITE-Build%20Tool-1689DB?style=flat-square"/>
-<img src="https://img.shields.io/badge/FRAMER-MOTION-333333?style=flat-square"/>
+<img src="https://img.shields.io/badge/REACT.js-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/FRAMER_MOTION-FF0080?style=for-the-badge"/>
 
-**A modern showcase of my development journey.**
+**Interactive Developer Portfolio**
 
-Interactive UI • Responsive architecture
-• Project showcase • Motion animations
+A personal platform showcasing technical skills,
+projects and professional development work.
 
 <a href="https://nithish-plum.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-0875CE?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/🚀_LIVE_PORTFOLIO-00A896?style=for-the-badge"/>
 </a>
+
 <a href="https://github.com/vjnithish17/Nithish">
-<img src="https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/💻_SOURCE_CODE-24292F?style=for-the-badge"/>
 </a>
 
 </div>
 
----
+<!-- MORE PROJECTS -->
+<img width="100%" height="5" src="https://capsule-render.vercel.app/api?type=rect&color=0:FC466B,100:3F5EFB&height=5"/>
 
-<!-- MORE WORK -->
-## 💻 Other Development Work
+## 💻 MORE DEVELOPMENT WORK
 
-| Project | Focus |
+<div align="center">
+
+| Project | Technologies |
 |:---|:---|
-| AI Expense Tracker | Transactions, Charts & AI Insights |
-| Employee Management System | React CRUD Application |
-| Dairy Farm Management | Milk, Expenses & Reports |
-
----
-
-<!-- GITHUB STATS -->
-## 📊 GitHub Performance
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vjnithish17&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0875CE&icon_color=0875CE&text_color=333333&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vjnithish17&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0875CE&text_color=333333"/>
-
-<br/><br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=vjnithish17&theme=default&hide_border=true&ring=0875CE&fire=1689DB&currStreakLabel=0875CE"/>
+| 💰 AI Expense Tracker | React, Node.js, MongoDB |
+| 👨‍💼 Employee Management | React, JavaScript |
+| 🐄 Dairy Farm Management | HTML, CSS, JavaScript |
 
 </div>
-
----
-
-<!-- CONTRIBUTION GRAPH -->
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vjnithish17&bg_color=FFFFFF&color=0875CE&line=1689DB&point=0756B8&area=true&hide_border=true&custom_title=Development%20Activity"/>
-
-</div>
-
----
 
 <!-- CURRENT FOCUS -->
-## 🎯 Currently Focused On
+<img width="100%" height="5" src="https://capsule-render.vercel.app/api?type=rect&color=0:11998E,100:38EF7D&height=5"/>
+
+## 🎯 CURRENT FOCUS
 
 <div align="center">
 
-| Area | Focus |
-|:---:|:---|
-| ⚛️ Frontend | Advanced React & JavaScript |
-| ⚙️ Backend | Node.js & REST APIs |
-| 🗄️ Database | MongoDB & Data Modeling |
-| 🧠 Problem Solving | DSA & JavaScript Practice |
-| 🚀 Engineering | Scalable Full Stack Applications |
+<img src="https://img.shields.io/badge/JavaScript-Advanced%20Practice-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/React-Development-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
 
 </div>
 
----
+<!-- GITHUB STATS -->
+<img width="100%" height="5" src="https://capsule-render.vercel.app/api?type=rect&color=0:FC466B,100:3F5EFB&height=5"/>
 
-<!-- CONNECT -->
+## 📊 GITHUB ANALYTICS
+
 <div align="center">
 
-## Let's Build Something Great.
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vjnithish17&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-**Open to learning, collaboration and software development opportunities.**
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vjnithish17&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<a href="https://www.linkedin.com/in/nithish-e-27b2822a5/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=vjnithish17&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+<!-- ACTIVITY GRAPH -->
+## 📈 CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vjnithish17&theme=tokyo-night&hide_border=true&area=true"/>
+
+</div>
+
+<!-- FOOTER -->
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=1000&color=7B2FF7&center=true&vCenter=true&width=550&lines=Thanks+for+visiting+my+profile!;Let's+Build+Something+Amazing!;Keep+Learning.+Keep+Growing."/>
+
+### 🤝 LET'S CONNECT
+
+<a href="https://www.linkedin.com/in/nithish-e-27b2822a2/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 <a href="https://nithish-plum.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-Explore-0875CE?style=for-the-badge&logo=vercel"/>
+<img src="https://img.shields.io/badge/Portfolio-Explore-7B2FF7?style=for-the-badge&logo=vercel"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=1000&color=0875CE&center=true&vCenter=true&width=500&lines=Build.+Learn.+Innovate.;Code+With+Purpose.;Keep+Growing+Every+Day." />
+**BUILD • CREATE • INNOVATE**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0756B8,50:1689DB,100:50C8E8&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,35:2575FC,70:00C9FF,100:92FE9D&height=150&section=footer&animation=twinkling"/>
 
 </div>
