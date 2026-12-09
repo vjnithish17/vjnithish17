@@ -1,202 +1,398 @@
-# NITHYASUNDHARAM E
+\<!-- ===================================================== -->
 
-### Full Stack Developer | MERN Stack | Software Engineering
+\<!--                    PROFILE HEADER                    -->
 
-Building modern, secure, and scalable web applications through clean code, thoughtful architecture, and practical engineering.
+\<!-- ===================================================== -->
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://nithish-plum.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nithyasundharam-e/)
-[![Email](https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vjnith17@gmail.com)
+\<p align="center">
+&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:172554,100:2563EB&height=220&section=header&text=NITHYASUNDHARAM%20E&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEERING&descSize=15&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:172554,100:2563EB\&height=220\&section=header\&text=NITHYASUNDHARAM%20E\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=38\&desc=FULL%20STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEERING\&descSize=15\&descAlignY=58\&animation=fadeIn)" />
+\</p>
 
----
+\<h3 align="center">   Engineering Modern Applications | Building Reliable Software | Continuous Innovation \</h3>
 
-## ABOUT ME
-
-I'm a Full Stack MERN Developer focused on developing reliable, maintainable, and user-friendly web applications.
-
-I work across frontend development, backend engineering, database integration, authentication, and application deployment.
-
-- Developing full-stack applications using the MERN ecosystem.
-- Designing RESTful APIs and backend services.
-- Implementing JWT authentication and role-based authorization.
-- Building responsive and reusable React components.
-- Managing MongoDB databases using Mongoose.
-- Working with Git, GitHub, and deployment platforms.
-- Exploring backend architecture and system design.
-
-**Current Focus:** Backend Engineering | System Design | Application Architecture
+\<p align="center">   \<a href="[https://nithish-plum.vercel.app/](https://nithish-plum.vercel.app/)">     \<img src="[https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/nithyasundharam-e/](https://www.linkedin.com/in/nithyasundharam-e/)">     \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:vjnith17\@gmail.com">     \<img src="[https://img.shields.io/badge/CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/CONTACT-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
 
 ---
 
-## TECHNOLOGY STACK
+\<!-- ===================================================== -->
 
-**Frontend Development**
+\<!--                    PROFESSIONAL SUMMARY               -->
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+\<!-- ===================================================== -->
 
-**Backend Development**
+\<h2>01 / PROFESSIONAL SUMMARY\</h2>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+\<table> \<tr> \<td width="65%" valign="top">
 
-**Database**
+### Full Stack Developer
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
+Focused on designing, developing, and deploying modern web applications using the MERN ecosystem.
 
-**Development Tools**
+I work across the software development lifecycle, combining frontend engineering, backend development, database management, authentication, and application deployment.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+My engineering approach emphasizes:
+
+- Maintainable and modular application architecture.
+- Secure authentication and authorization.
+- Efficient REST API development.
+- Responsive and reusable UI components.
+- Database modeling and data integrity.
+- Performance, usability, and reliability.
+
+\</td>
+\<td width="35%" valign="top">
+
+### DEVELOPMENT FOCUS
+
+**Frontend Engineering**
+
+React & Modern JavaScript
+
+**Backend Engineering**
+
+Node.js & Express.js
+
+**Database Systems**
+
+MongoDB & Mongoose
+
+**Application Security**
+
+JWT & RBAC
+
+**Architecture**
+
+Modular Application Design
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## FEATURED PROJECTS
+\<!-- ===================================================== -->
 
-### 01. Smart Service Booking & Management System
+\<!--                    TECHNOLOGY STACK                   -->
+
+\<!-- ===================================================== -->
+
+\<h2>02 / TECHNOLOGY & ENGINEERING STACK\</h2>
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### FRONTEND ENGINEERING
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,js,react,vite&theme=dark](https://skillicons.dev/icons?i=html,css,bootstrap,js,react,vite\&theme=dark)" />
+\</p>
+
+- Responsive UI Development
+- Component-Based Architecture
+- JavaScript ES6+
+- State Management
+- API Integration
+
+\</td>
+\<td width="50%" valign="top">
+
+### BACKEND ENGINEERING
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,express&theme=dark](https://skillicons.dev/icons?i=nodejs,express\&theme=dark)" />
+\</p>
+
+- RESTful API Architecture
+- Authentication & Authorization
+- JWT and bcrypt
+- Middleware Development
+- CRUD Operations
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### DATABASE ENGINEERING
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mongodb&theme=dark](https://skillicons.dev/icons?i=mongodb\&theme=dark)" />
+\</p>
+
+- MongoDB
+- MongoDB Atlas
+- Mongoose ODM
+- Data Modeling
+- Schema Management
+
+\</td>
+\<td width="50%" valign="top">
+
+### DEVELOPMENT ECOSYSTEM
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,npm,vercel&theme=dark](https://skillicons.dev/icons?i=git,github,postman,vscode,npm,vercel\&theme=dark)" />
+\</p>
+
+- Git & GitHub
+- Postman
+- VS Code
+- npm
+- Vercel & Render
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+\<!-- ===================================================== -->
+
+\<!--                    SELECTED PROJECTS                  -->
+
+\<!-- ===================================================== -->
+
+\<h2>03 / SELECTED ENGINEERING PROJECTS\</h2>
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 01. SMART SERVICE BOOKING
 
 **Full Stack MERN Application**
 
-A centralized service management platform connecting customers, technicians, and administrators through an integrated booking management system.
+A centralized service management platform connecting customers, technicians, and administrators.
 
-**Key Features**
-- Multi-role authentication: Admin, Technician, Customer.
-- JWT authentication and protected routes.
-- Role-Based Access Control (RBAC).
+**Engineering Highlights**
+
+- Multi-role authentication.
+- JWT and protected routes.
+- Role-Based Access Control.
 - Service and technician management.
-- Booking creation, assignment, and cancellation.
-- Technician booking management.
-- Booking status tracking.
-- Admin dashboard and statistics.
-- RESTful API integration.
+- Booking assignment and tracking.
+- Admin dashboard and analytics.
+- REST API integration.
 
-**Technology:** React.js | Vite | Node.js | Express.js | MongoDB | Mongoose | JWT | Recharts
+**Stack**
 
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Visit_Application-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://ssb-projects.vercel.app/)
+`React` `Node` `Express` `MongoDB` `JWT`
 
----
+\<p>
+\<a href="[https://ssb-projects.vercel.app/](https://ssb-projects.vercel.app/)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20LIVE%20PROJECT-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE%20LIVE%20PROJECT-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
+\</a>
+\</p>
 
-### 02. VAYAL – Traditional Heritage Rice
+\</td>
+\<td width="50%" valign="top">
 
-**Frontend Development & E-commerce Experience**
+### 02. VAYAL – HERITAGE RICE
 
-A modern web experience showcasing traditional Tamil heritage rice through an engaging product presentation and shopping interface.
+**Frontend & E-commerce Experience**
 
-**Key Features**
+A modern digital experience showcasing traditional Tamil heritage rice through an interactive shopping interface.
+
+**Engineering Highlights**
+
 - Responsive website architecture.
-- Modern product showcase.
+- Product showcase.
 - Interactive shopping cart.
-- Dynamic user interactions.
-- Animated UI components.
-- Mobile-friendly interface.
-- Responsive layouts.
+- Dynamic UI interactions.
+- Animated components.
+- Mobile-first layouts.
+- Responsive user experience.
 
-**Technology:** React.js | Vite | JavaScript ES6+ | CSS3
+**Stack**
 
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Visit_Website-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://heritage-rice.vercel.app/)
+`React` `Vite` `JavaScript` `CSS3`
 
----
+\<p>
+\<a href="[https://heritage-rice.vercel.app/](https://heritage-rice.vercel.app/)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20LIVE%20PROJECT-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE%20LIVE%20PROJECT-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
+\</a>
+\</p>
 
-### 03. AI Expense Tracker
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-**Full Stack Financial Management Application**
+### 03. AI EXPENSE TRACKER
 
-An expense management application designed to simplify financial tracking and provide intelligent spending insights.
+**Financial Management Application**
 
-**Key Features**
+A financial tracking platform with transaction management and AI-assisted spending insights.
+
+**Engineering Highlights**
+
 - Income and expense management.
 - Transaction CRUD operations.
-- AI-powered expense insights.
-- Financial dashboard and analytics.
+- AI-powered financial insights.
+- Dashboard and analytics.
 - Backend API integration.
-- Transaction management.
+- Financial data management.
 
-**Technology:** React.js | Node.js | Express.js | MongoDB | REST APIs
+**Stack**
 
-[![GitHub](https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vjnithish17/ai-expense-tracker)
+`React` `Node` `Express` `MongoDB` `AI`
 
----
+\<p>
+\<a href="[https://github.com/vjnithish17/ai-expense-tracker](https://github.com/vjnithish17/ai-expense-tracker)">
+\<img src="[https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\</p>
 
-### 04. Dairy Farm Management System
+\</td>
+\<td width="50%" valign="top">
 
-**Business Management Web Application**
+### 04. DAIRY FARM MANAGEMENT
 
-A web-based management solution developed to digitize dairy farm operations and simplify daily business activities.
+**Business Management Application**
 
-**Key Features**
-- Cow and livestock management.
-- Daily milk production tracking.
-- Morning and evening milk entries.
+A digital solution for dairy farm operations and daily business management.
+
+**Engineering Highlights**
+
+- Cow management.
+- Milk production tracking.
+- Morning and evening entries.
 - Income and expense management.
-- Dashboard with business statistics.
-- CRUD-based data management.
-- Responsive user interface.
+- Business statistics dashboard.
+- CRUD operations.
 
-**Technology:** HTML5 | CSS3 | JavaScript ES6+
+**Stack**
 
-[![GitHub](https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vjnithish17/Dairy-Farm)
+`HTML5` `CSS3` `JavaScript ES6+`
 
----
+\<p>
+\<a href="[https://github.com/vjnithish17/Dairy-Farm](https://github.com/vjnithish17/Dairy-Farm)">
+\<img src="[https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\</p>
 
-## ENGINEERING APPROACH
-
-| Engineering Area | Implementation Focus |
-|---|---|
-| Application Architecture | Modular and maintainable code |
-| API Engineering | RESTful API design |
-| Authentication | JWT and password hashing |
-| Authorization | Role-based permissions |
-| Database Engineering | Schema design and data modeling |
-| Frontend Architecture | Reusable React components |
-| Version Control | Git and GitHub |
-| Deployment | Vercel and Render |
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## GITHUB STATISTICS
+\<!-- ===================================================== -->
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vjnith17&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+\<!--                    ENGINEERING PRINCIPLES             -->
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vjnith17&layout=compact&theme=tokyonight&hide_border=true)
+\<!-- ===================================================== -->
 
-![GitHub Streak](https://streak-stats.demolab.com?user=vjnith17&theme=tokyonight&hide_border=true)
+\<h2>04 / SOFTWARE ENGINEERING PRINCIPLES\</h2>
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vjnith17&theme=tokyo-night&hide_border=true)
-
----
-
-## CURRENT LEARNING
-
-- Advanced Node.js and Express.js.
-- Backend architecture and system design.
-- Scalable REST API development.
-- MongoDB optimization.
-- Application security.
-- Software engineering best practices.
+| Engineering Discipline | Technical Focus                        |
+| :--------------------- | :------------------------------------- |
+| Architecture           | Modular and maintainable code          |
+| API Design             | RESTful services and HTTP methods      |
+| Security               | JWT authentication and bcrypt          |
+| Authorization          | Role-Based Access Control              |
+| Data Management        | MongoDB schema and data modeling       |
+| Frontend               | Reusable components and responsive UI  |
+| Integration            | Frontend-backend communication         |
+| Deployment             | Cloud hosting and application delivery |
 
 ---
 
-## CONNECT WITH ME
+\<!-- ===================================================== -->
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vjnith17)
+\<!--                    GITHUB ANALYTICS                   -->
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nithyasundharam-e/)
+\<!-- ===================================================== -->
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://nithish-plum.vercel.app/)
+\<h2>05 / GITHUB PERFORMANCE & ANALYTICS\</h2>
 
-**Email:** nithyasundharame17@gmail.com
+\<p align="center">
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=vjnith17&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=vjnith17\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vjnith17&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=vjnith17\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+\<img width="75%" src="[https://streak-stats.demolab.com?user=vjnith17&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=vjnith17\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=vjnith17&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=vjnith17\&theme=tokyo-night\&hide_border=true)" />
+\</p>
 
 ---
 
-**ENGINEERING SOLUTIONS. BUILDING EXPERIENCES. CONTINUOUSLY EVOLVING.**
+\<!-- ===================================================== -->
 
-*Thanks for visiting my GitHub profile!*
+\<!--                    CONTINUOUS DEVELOPMENT             -->
+
+\<!-- ===================================================== -->
+
+\<h2>06 / CONTINUOUS ENGINEERING DEVELOPMENT\</h2>
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+**BACKEND & SYSTEMS**
+
+- Advanced Node.js
+- Express.js Architecture
+- API Optimization
+- Database Optimization
+- System Design
+
+\</td>
+\<td width="50%" valign="top">
+
+**SOFTWARE ENGINEERING**
+
+- Application Security
+- Scalable Architecture
+- Code Quality
+- Performance Optimization
+- Engineering Best Practices
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+\<!-- ===================================================== -->
+
+\<!--                    PROFESSIONAL NETWORK               -->
+
+\<!-- ===================================================== -->
+
+\<h2>07 / PROFESSIONAL NETWORK\</h2>
+
+\<p align="center">
+\<a href="[https://github.com/vjnith17](https://github.com/vjnith17)">
+\<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/nithyasundharam-e/](https://www.linkedin.com/in/nithyasundharam-e/)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+\<a href="[https://nithish-plum.vercel.app/](https://nithish-plum.vercel.app/)">
+\<img src="[https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
+\</a>
+\</p>
+
+\<p align="center">
+\<strong>Email:\</strong> vjnith17\@gmail.com
+\</p>
+
+---
+
+\<p align="center">
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,100:0F172A\&height=120\&section=footer)"/>
+\</p>
+
+\<p align="center">
+\<strong>ENGINEERING SOLUTIONS · BUILDING EXPERIENCES · CONTINUOUSLY EVOLVING\</strong>
+\</p>
+
+\<p align="center">
+\<sub>Thanks for visiting my GitHub profile.\</sub>
+\</p>
