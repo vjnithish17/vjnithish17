@@ -1,6 +1,6 @@
 
 <!-- ============================================================
-     NITHISH E | PREMIUM GITHUB DEVELOPER PROFILE
+     NITHYASUNDHARAM E | PREMIUM GITHUB DEVELOPER PROFILE
      Design: Midnight Navy | Electric Blue | White
      Version: 6.0
 ============================================================ -->
@@ -288,23 +288,7 @@ Employee records and CRUD-based management application.
 
 ---
 
-<!-- ==================== ENGINEERING FOCUS ==================== -->
 
-## ENGINEERING FOCUS
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/01-Frontend%20Architecture-1267B1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/02-Backend%20Development-173E70?style=for-the-badge"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/03-Database%20Management-287A55?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/04-API%20Integration-7255B8?style=for-the-badge"/>
-
-</div>
-
----
 
 <!-- ==================== GITHUB ANALYTICS ==================== -->
 
@@ -312,25 +296,7 @@ Employee records and CRUD-based management application.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vjnithish17&show_icons=true&theme=transparent&hide_border=true&title_color=1267B1&icon_color=1267B1&text_color=53657D&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vjnithish17&layout=compact&theme=transparent&hide_border=true&title_color=1267B1&text_color=53657D"/>
-
-<br/><br/>
-
 <img width="90%" src="https://streak-stats.demolab.com?user=vjnithish17&theme=default&hide_border=true&ring=1267B1&fire=0879D9&currStreakLabel=1267B1"/>
-
-</div>
-
----
-
-<!-- ==================== CONTRIBUTIONS ==================== -->
-
-## CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vjnithish17&bg_color=FFFFFF&color=1267B1&line=0879D9&point=173E70&area=true&hide_border=true&custom_title=GitHub%20Development%20Activity"/>
 
 </div>
 
