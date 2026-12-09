@@ -121,7 +121,7 @@ with modern frontend and backend technologies.
 
 ### 01. SMART SERVICE BOOKING
 
-<img src="./assets/smart-service.png" width="100%" alt="Smart Service Booking System"/>
+<img src="./smart-service.png" width="100%" alt="Smart Service Booking System"/>
 
 <img src="https://img.shields.io/badge/MERN-FULL%20STACK-1267B1?style=flat-square"/>
 <img src="https://img.shields.io/badge/JWT-AUTH-173E70?style=flat-square"/>
@@ -161,7 +161,7 @@ and administrators through an integrated service workflow.
 
 ### 02. VAYAL – HERITAGE RICE
 
-<img src="./assets/heritage-rice.png" width="100%" alt="VAYAL Heritage Rice Website"/>
+<img src="./heritage-rice.png" width="100%" alt="VAYAL Heritage Rice Website"/>
 
 <img src="https://img.shields.io/badge/WEB-PROJECT-9B783B?style=flat-square"/>
 <img src="https://img.shields.io/badge/ECOMMERCE-EXPERIENCE-287A55?style=flat-square"/>
@@ -203,7 +203,7 @@ rice varieties through an immersive brand experience.
 
 ### 03. DAIRY FARM MANAGEMENT SYSTEM
 
-<img src="./assets/dairy-farm.png" width="85%" alt="Dairy Farm Management System"/>
+<img src="./dairy-farm.png" width="85%" alt="Dairy Farm Management System"/>
 
 <img src="https://img.shields.io/badge/FARM-MANAGEMENT-287A55?style=flat-square"/>
 <img src="https://img.shields.io/badge/DATA-TRACKING-1267B1?style=flat-square"/>
