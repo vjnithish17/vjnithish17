@@ -20,7 +20,7 @@
 <a href="https://nithish-plum.vercel.app/">
 <img src="https://img.shields.io/badge/PORTFOLIO-Explore%20My%20Work-1267B1?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/in/nithish-e-27b2822a5/">
+<a href="https://www.linkedin.com/in/nithyasundharam-e/">
 <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://github.com/vjnithish17">
@@ -331,7 +331,7 @@ collaboration and building meaningful digital products.**
 
 <br/>
 
-<a href="https://www.linkedin.com/in/nithish-e-27b2822a5/">
+<a href="https://www.linkedin.com/in/nithyasundharam-e/">
 <img src="https://img.shields.io/badge/LINKEDIN-Professional%20Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
